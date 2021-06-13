@@ -1,0 +1,1 @@
+This wiki stores PDF files.
